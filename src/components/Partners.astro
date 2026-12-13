@@ -4,6 +4,10 @@ import stripeLogo from '~/assets/images/partners/stripe.svg';
 import krakenLogo from '~/assets/images/partners/kraken.svg';
 import bitgoLogo from '~/assets/images/partners/bitgo.svg';
 import bitcoinLogo from '~/assets/images/partners/bitcoin-logo-white.svg';
+import edxLogo from '~/assets/images/partners/edx-logo-white.svg';
+import cantorLogo from '~/assets/images/partners/cantor-fitzgerald-logo-white.svg';
+import galaxyLogo from '~/assets/images/partners/galaxy-digital-logo-white.svg';
+import g20Logo from '~/assets/images/partners/g20-group-logo-white.svg';
 import { getLocaleFromPath, useTranslations } from '~/i18n';
 
 const locale = getLocaleFromPath(new URL(Astro.url).pathname);
@@ -13,8 +17,23 @@ const stripeSrc = typeof stripeLogo === 'string' ? stripeLogo : stripeLogo.src;
 const krakenSrc = typeof krakenLogo === 'string' ? krakenLogo : krakenLogo.src;
 const bitgoSrc = typeof bitgoLogo === 'string' ? bitgoLogo : bitgoLogo.src;
 const bitcoinSrc = typeof bitcoinLogo === 'string' ? bitcoinLogo : bitcoinLogo.src;
+const edxSrc = typeof edxLogo === 'string' ? edxLogo : edxLogo.src;
+const cantorSrc = typeof cantorLogo === 'string' ? cantorLogo : cantorLogo.src;
+const galaxySrc = typeof galaxyLogo === 'string' ? galaxyLogo : galaxyLogo.src;
+const g20Src = typeof g20Logo === 'string' ? g20Logo : g20Logo.src;
 
 const partners = [
+  { isSvg: true, src: edxSrc, title: 'EDX Markets', href: 'https://edxmarkets.com/', width: 70, height: 26 },
+  {
+    isSvg: true,
+    src: cantorSrc,
+    title: 'Cantor Fitzgerald',
+    href: 'https://www.cantor.com/',
+    width: 108,
+    height: 36,
+  },
+  { isSvg: true, src: galaxySrc, title: 'Galaxy Digital', href: 'https://www.galaxy.com/', width: 91, height: 26 },
+  { isSvg: true, src: g20Src, title: 'G-20 Group', href: 'https://www.g20.group/', width: 75, height: 24 },
   {
     image: '~/assets/images/partners/blockdaemon-white.png',
     title: 'Blockdaemon',
